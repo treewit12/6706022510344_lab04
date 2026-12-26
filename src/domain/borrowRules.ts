@@ -3,6 +3,7 @@
 // ทำผิดกฎจะ throw Error ที่มีข้อความให้แสดงบนหน้าจอ
 import type { Equipment } from "../types";
 
+
 /** ยืมพร้อมกันได้ไม่เกินกี่ชิ้นต่อคน */
 export const MAX_BORROW = 3;
 
